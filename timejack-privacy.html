@@ -16,7 +16,7 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui
 header{text-align:center;margin-bottom:24px}
 header h1{font-size:30px;margin:0 0 4px;letter-spacing:.5px}
 header p{margin:0;color:var(--muted);font-size:15px}
-nav{display:flex;justify-content:center;gap:10px;margin:18px 0 28px}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px 0 28px}
 nav a{padding:8px 18px;border:1px solid var(--line);border-radius:999px;color:var(--text);text-decoration:none;font-weight:600;font-size:15px;background:var(--card)}
 nav a:hover{border-color:var(--accent);color:var(--accent)}
 section.lang{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 22px;margin-bottom:28px}
@@ -37,11 +37,11 @@ footer{text-align:center;color:var(--muted);font-size:14px}
 <h1>TIMEJACK</h1>
 <p>DRACORION SOFTWARE LLC</p>
 </header>
-<nav><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
+<nav><a href="#tr">Türkçe</a><a href="#en">English</a><a href="#de">Deutsch</a><a href="#az">Azərbaycanca</a><a href="#ru">Русский</a><a href="#id">Bahasa Indonesia</a><a href="#ka">ქართული</a><a href="#pt">Português</a></nav>
 
 <section class="lang" id="tr" lang="tr">
 <h2>Gizlilik Politikası</h2>
-<p class="date">Son güncelleme: 6 Aralık 2026</p>
+<p class="date">Son güncelleme: 9 Aralık 2026</p>
 <p>Bu politika, DRACORION SOFTWARE LLC ("biz") tarafından geliştirilen <strong>Timejack</strong> oyununda hangi bilgilerin toplandığını, nasıl kullanıldığını ve haklarını anlatır.</p>
 
 <h3>1. Topladığımız bilgiler</h3>
@@ -60,7 +60,10 @@ footer{text-align:center;color:var(--muted);font-size:14px}
 <h4>Sohbet ve topluluk güvenliği</h4>
 <ul>
 <li>Oyun içi yazılı sohbet mesajları</li>
+<li>Arkadaş listen ve arkadaşlarınla yazıştığın özel mesajlar</li>
+<li>Maç kayıtları: oda, rolün, oyların, maç sonucu</li>
 <li>Gönderdiğin veya hakkında gönderilen oyuncu şikâyetleri</li>
+<li>Destek talepleri ve bunlara eklediğin dosyalar (resim, video, PDF)</li>
 <li>Uyarı, susturma ve yasak gibi moderasyon kayıtları</li>
 </ul>
 <h4>Satın almalar</h4>
@@ -71,6 +74,7 @@ footer{text-align:center;color:var(--muted);font-size:14px}
 <h4>Teknik bilgiler</h4>
 <ul>
 <li>Oyun sunucularına bağlanırken IP adresin ve bağlantı zamanı</li>
+<li>Çeviri özelliğini kullandığında telefonunun ülke ayarı (ör. "TR"); hangi çeviri hizmetinin kullanılacağını seçmek için</li>
 </ul>
 
 <h3>2. Bilgileri nasıl kullanıyoruz</h3>
@@ -81,6 +85,7 @@ footer{text-align:center;color:var(--muted);font-size:14px}
 <li>Ödüllü reklam izlediğinde ödülünü vermek</li>
 <li>Küfür, hakaret, hile ve oyunu bozan davranışlara karşı oyuncuları korumak</li>
 <li>Destek taleplerine cevap vermek</li>
+<li>İstediğinde sohbet mesajlarını ve postaları kendi diline çevirmek</li>
 </ul>
 <p>Bilgilerini <strong>satmayız</strong>.</p>
 
@@ -94,14 +99,18 @@ footer{text-align:center;color:var(--muted);font-size:14px}
 <li><strong>Google:</strong> Google Play, satın almalar ve Google ile giriş</li>
 <li><strong>Netcup GmbH (Almanya):</strong> oyun ve hesap sunucularımızın barındırıldığı yer</li>
 <li><strong>Unity Technologies (LevelPlay):</strong> ödüllü reklamlar</li>
-<li><strong>Sesli sohbet ve çeviri hizmetleri:</strong> bu özellikler oyuna eklendiğinde ve sen kullandığında</li>
+<li><strong>Çeviri hizmetleri:</strong> Bir mesajın veya postanın yanındaki çevir (⇄) düğmesine bastığında, yalnızca o yazının metni ve seçtiğin dil çevrilmek üzere Anthropic (ABD) veya MyMemory / Translated (İtalya) hizmetine gönderilir. Adın, oyuncu numaran veya hesap bilgilerin gönderilmez. Bazı çeviriler kendi sunucumuzda çalışan çeviri programıyla yapılır ve hiçbir yere gönderilmez.</li>
+<li><strong>Sesli sohbet hizmeti:</strong> bu özellik oyuna eklendiğinde ve sen kullandığında</li>
 </ul>
 <p>Yasal bir zorunluluk olduğunda resmi makamlarla da paylaşabiliriz.</p>
 
 <h3>5. Saklama süreleri</h3>
 <ul>
 <li><strong>Hesap ve oyun bilgileri:</strong> hesabını silene kadar</li>
-<li><strong>Sohbet mesajları:</strong> 30 gün, sonra otomatik silinir</li>
+<li><strong>Sohbet mesajları ve özel mesajlar:</strong> 30 gün, sonra otomatik silinir. Geri aldığın veya sildiğin özel mesajlar da şikâyet incelemesi için bu 30 gün boyunca sunucuda kalır.</li>
+<li><strong>Çeviriler:</strong> aynı yazı tekrar çevrilmesin diye 30 gün saklanır, sonra otomatik silinir</li>
+<li><strong>Maç kayıtları:</strong> 90 gün</li>
+<li><strong>Destek taleplerine eklenen dosyalar:</strong> 90 gün</li>
 <li><strong>Moderasyon kayıtları:</strong> kötüye kullanımı önlemek için gerekli olduğu sürece</li>
 <li><strong>Sunucu yedekleri:</strong> 14 gün</li>
 </ul>
@@ -131,7 +140,7 @@ footer{text-align:center;color:var(--muted);font-size:14px}
 
 <section class="lang" id="en" lang="en">
 <h2>Privacy Policy</h2>
-<p class="date">Last updated: December 6, 2026</p>
+<p class="date">Last updated: December 9, 2026</p>
 <p>This policy explains what information is collected in <strong>Timejack</strong>, a game developed by DRACORION SOFTWARE LLC ("we", "us"), how it is used, and what your rights are.</p>
 
 <h3>1. Information we collect</h3>
@@ -150,7 +159,10 @@ footer{text-align:center;color:var(--muted);font-size:14px}
 <h4>Chat and community safety</h4>
 <ul>
 <li>In-game text chat messages</li>
+<li>Your friends list and the private messages you exchange with friends</li>
+<li>Match records: room, your role, votes and the match result</li>
 <li>Player reports you send or that are sent about you</li>
+<li>Support requests and the files you attach to them (images, videos, PDFs)</li>
 <li>Moderation records such as warnings, mutes and bans</li>
 </ul>
 <h4>Purchases</h4>
@@ -161,6 +173,7 @@ footer{text-align:center;color:var(--muted);font-size:14px}
 <h4>Technical information</h4>
 <ul>
 <li>Your IP address and connection time when you connect to our game servers</li>
+<li>When you use translation, your phone's country setting (e.g. "US"), used to choose which translation service to use</li>
 </ul>
 
 <h3>2. How we use information</h3>
@@ -171,6 +184,7 @@ footer{text-align:center;color:var(--muted);font-size:14px}
 <li>To give you your reward when you watch a rewarded ad</li>
 <li>To protect players from profanity, harassment, cheating and disruptive behavior</li>
 <li>To answer support requests</li>
+<li>To translate chat messages and mail into your language when you ask</li>
 </ul>
 <p>We <strong>do not sell</strong> your information.</p>
 
@@ -184,14 +198,18 @@ footer{text-align:center;color:var(--muted);font-size:14px}
 <li><strong>Google:</strong> Google Play, purchases and Google sign-in</li>
 <li><strong>Netcup GmbH (Germany):</strong> hosting for our game and account servers</li>
 <li><strong>Unity Technologies (LevelPlay):</strong> rewarded ads</li>
-<li><strong>Voice chat and translation services:</strong> when these features are added and you use them</li>
+<li><strong>Translation services:</strong> When you tap the translate (⇄) button next to a message or mail, only the text of that message and your chosen language are sent to Anthropic (USA) or MyMemory / Translated (Italy) to be translated. Your name, player number and account details are not sent. Some translations are done by translation software running on our own server and are not sent anywhere.</li>
+<li><strong>Voice chat service:</strong> when this feature is added and you use it</li>
 </ul>
 <p>We may also share information with authorities when required by law.</p>
 
 <h3>5. Retention</h3>
 <ul>
 <li><strong>Account and game data:</strong> until you delete your account</li>
-<li><strong>Chat messages:</strong> 30 days, then deleted automatically</li>
+<li><strong>Chat messages and private messages:</strong> 30 days, then deleted automatically. Private messages you unsend or delete also stay on our server for these 30 days so that reports can be reviewed.</li>
+<li><strong>Translations:</strong> kept for 30 days so the same text is not translated again, then deleted automatically</li>
+<li><strong>Match records:</strong> 90 days</li>
+<li><strong>Files attached to support requests:</strong> 90 days</li>
 <li><strong>Moderation records:</strong> as long as needed to prevent abuse</li>
 <li><strong>Server backups:</strong> 14 days</li>
 </ul>
@@ -217,6 +235,601 @@ footer{text-align:center;color:var(--muted);font-size:14px}
 
 <h3>11. Contact</h3>
 <p><strong>DRACORION SOFTWARE LLC</strong><br>8206 Louisiana Blvd NE Ste A, Albuquerque, NM 87113, USA<br><a href="mailto:dracorionsoftware@gmail.com">dracorionsoftware@gmail.com</a></p>
+</section>
+
+<section class="lang" id="de" lang="de">
+<h2>Datenschutzerklärung</h2>
+<p class="date">Zuletzt aktualisiert: 9. Dezember 2026</p>
+<p class="box">Diese Übersetzung dient der Information. Bei Abweichungen gilt die englische Fassung.</p>
+<p>Diese Erklärung beschreibt, welche Informationen in <strong>Timejack</strong>, einem Spiel von DRACORION SOFTWARE LLC („wir“, „uns“), erhoben werden, wie sie verwendet werden und welche Rechte du hast.</p>
+
+<h3>1. Welche Informationen wir erheben</h3>
+<h4>Kontoinformationen</h4>
+<ul>
+<li>Eine Gastkonto-ID und eine 8-stellige Spielernummer, die beim ersten Öffnen des Spiels automatisch erstellt werden</li>
+<li>Der Spitzname und das Aussehen deiner Figur, die du wählst</li>
+<li>Wenn du ein Google-Konto verknüpfst: deine Google-Konto-ID und E-Mail-Adresse</li>
+</ul>
+<h4>Spielinformationen</h4>
+<ul>
+<li>Gold, Edelsteine, Erfahrungspunkte und deine Gegenstände</li>
+<li>Spielergebnisse, Aufgabenfortschritt und Erfolge</li>
+<li>Auswahlen wie dein Profilrahmen und dein Titel</li>
+</ul>
+<h4>Chat und Sicherheit der Community</h4>
+<ul>
+<li>Textnachrichten im Spielchat</li>
+<li>Deine Freundesliste und die privaten Nachrichten, die du mit Freunden austauschst</li>
+<li>Spielprotokolle: Raum, deine Rolle, Stimmen und das Spielergebnis</li>
+<li>Spielermeldungen, die du sendest oder die über dich gesendet werden</li>
+<li>Supportanfragen und die Dateien, die du anhängst (Bilder, Videos, PDFs)</li>
+<li>Moderationsprotokolle wie Verwarnungen, Stummschaltungen und Sperren</li>
+</ul>
+<h4>Käufe</h4>
+<ul>
+<li>Das gekaufte Produkt, das Datum und die Google-Play-Bestellnummer</li>
+<li>Alle Zahlungen werden über Google Play abgewickelt. <strong>Wir sehen oder speichern niemals deine Karten- oder Bankdaten.</strong></li>
+</ul>
+<h4>Technische Informationen</h4>
+<ul>
+<li>Deine IP-Adresse und die Verbindungszeit, wenn du dich mit unseren Spielservern verbindest</li>
+<li>Wenn du die Übersetzung nutzt, die Ländereinstellung deines Telefons (z. B. „DE“), um den passenden Übersetzungsdienst auszuwählen</li>
+</ul>
+
+<h3>2. Wie wir Informationen verwenden</h3>
+<ul>
+<li>Um dein Konto, deine Gegenstände und deinen Fortschritt zu speichern</li>
+<li>Um dich mit anderen Spielern zusammenzubringen</li>
+<li>Um zu prüfen, ob deine Käufe echt sind, und sie deinem Konto gutzuschreiben</li>
+<li>Um dir deine Belohnung zu geben, wenn du eine Belohnungswerbung ansiehst</li>
+<li>Um Spieler vor Beleidigungen, Belästigung, Betrug und störendem Verhalten zu schützen</li>
+<li>Um Supportanfragen zu beantworten</li>
+<li>Um Chatnachrichten und Post auf Wunsch in deine Sprache zu übersetzen</li>
+</ul>
+<p>Wir <strong>verkaufen</strong> deine Informationen <strong>nicht</strong>.</p>
+
+<h3>3. Werbung</h3>
+<p>Timejack enthält nur Belohnungswerbung, die du freiwillig ansiehst. Werbung anzusehen ist nie Pflicht. Die Werbung wird von Unity LevelPlay und dessen Partner-Werbenetzwerken ausgeliefert. Diese Dienste können die Werbe-ID, die IP-Adresse und Geräteinformationen deines Geräts verwenden, um Werbung anzuzeigen und zu messen.</p>
+<p>Spieler im Europäischen Wirtschaftsraum und im Vereinigten Königreich werden vor personalisierter Werbung um ihre Einwilligung gebeten. Du kannst deine Wahl jederzeit in den Spieleinstellungen ändern. Deine Werbe-ID kannst du in den Geräteeinstellungen zurücksetzen oder löschen.</p>
+
+<h3>4. Dienstleister</h3>
+<p>Wir geben Informationen nur so weit weiter, wie es für das Spiel nötig ist, und zwar an diese Dienstleister:</p>
+<ul>
+<li><strong>Google:</strong> Google Play, Käufe und Google-Anmeldung</li>
+<li><strong>Netcup GmbH (Deutschland):</strong> Hosting unserer Spiel- und Kontoserver</li>
+<li><strong>Unity Technologies (LevelPlay):</strong> Belohnungswerbung</li>
+<li><strong>Übersetzungsdienste:</strong> Wenn du auf die Übersetzen-Taste (⇄) neben einer Nachricht oder Post tippst, werden nur der Text dieser Nachricht und deine gewählte Sprache zur Übersetzung an Anthropic (USA) oder MyMemory / Translated (Italien) gesendet. Dein Name, deine Spielernummer und deine Kontodaten werden nicht gesendet. Manche Übersetzungen erstellt eine Übersetzungssoftware auf unserem eigenen Server; sie werden nirgendwohin gesendet.</li>
+<li><strong>Sprachchat-Dienst:</strong> wenn diese Funktion hinzugefügt wird und du sie nutzt</li>
+</ul>
+<p>Wenn das Gesetz es verlangt, können wir Informationen auch an Behörden weitergeben.</p>
+
+<h3>5. Speicherdauer</h3>
+<ul>
+<li><strong>Konto- und Spieldaten:</strong> bis du dein Konto löschst</li>
+<li><strong>Chatnachrichten und private Nachrichten:</strong> 30 Tage, danach automatisch gelöscht. Private Nachrichten, die du zurückziehst oder löschst, bleiben ebenfalls diese 30 Tage auf unserem Server, damit Meldungen geprüft werden können.</li>
+<li><strong>Übersetzungen:</strong> 30 Tage, damit derselbe Text nicht erneut übersetzt wird, danach automatisch gelöscht</li>
+<li><strong>Spielprotokolle:</strong> 90 Tage</li>
+<li><strong>An Supportanfragen angehängte Dateien:</strong> 90 Tage</li>
+<li><strong>Moderationsprotokolle:</strong> so lange, wie es zur Verhinderung von Missbrauch nötig ist</li>
+<li><strong>Server-Backups:</strong> 14 Tage</li>
+</ul>
+
+<h3 id="delete-account-de">6. Dein Konto löschen</h3>
+<div class="box">
+<p><strong>Im Spiel:</strong> Profil → <strong>Konto löschen</strong></p>
+<p><strong>Per E-Mail:</strong> Sende eine E-Mail mit dem Betreff „Timejack Kontolöschung“ und deiner Spielernummer an <a href="mailto:dracorionsoftware@gmail.com?subject=Timejack%20Kontolöschung">dracorionsoftware@gmail.com</a>.</p>
+</div>
+<p>Die Daten eines gelöschten Kontos werden innerhalb von 30 Tagen dauerhaft aus unseren Systemen und innerhalb weiterer 14 Tage aus den Backups entfernt. Gelöschte Konten, Gegenstände und Käufe können nicht wiederhergestellt werden.</p>
+
+<h3>7. Kinder</h3>
+<p>Timejack ist für Spieler <strong>ab 13 Jahren</strong> gedacht. Wir erheben wissentlich keine Informationen von Kindern unter 13 Jahren. Wenn wir ein solches Konto bemerken, löschen wir es.</p>
+
+<h3>8. Deine Rechte</h3>
+<p>Je nach den Gesetzen deines Landes (z. B. DSGVO, CCPA oder KVKK) hast du das Recht, auf deine Informationen zuzugreifen, sie berichtigen oder löschen zu lassen und ihrer Verarbeitung zu widersprechen. Schreib uns dazu eine E-Mail.</p>
+
+<h3>9. Sicherheit</h3>
+<p>Wir treffen angemessene technische und organisatorische Maßnahmen, um deine Informationen zu schützen. Keine Übertragung über das Internet ist jedoch zu 100 % sicher.</p>
+
+<h3>10. Änderungen</h3>
+<p>Wir können diese Erklärung aktualisieren. Wichtige Änderungen kündigen wir über die Post im Spiel an.</p>
+
+<h3>11. Kontakt</h3>
+<p><strong>DRACORION SOFTWARE LLC</strong><br>8206 Louisiana Blvd NE Ste A, Albuquerque, NM 87113, USA<br><a href="mailto:dracorionsoftware@gmail.com">dracorionsoftware@gmail.com</a></p>
+</section>
+<section class="lang" id="az" lang="az">
+<h2>Məxfilik Siyasəti</h2>
+<p class="date">Son yenilənmə: 9 dekabr 2026</p>
+<p class="box">Bu tərcümə məlumat xarakterlidir. Fərq olarsa, ingilis dilindəki mətn əsas götürülür.</p>
+<p>Bu siyasət DRACORION SOFTWARE LLC ("biz") tərəfindən hazırlanmış <strong>Timejack</strong> oyununda hansı məlumatların toplandığını, necə istifadə edildiyini və hüquqlarını izah edir.</p>
+
+<h3>1. Topladığımız məlumatlar</h3>
+<h4>Hesab məlumatları</h4>
+<ul>
+<li>Oyunu ilk dəfə açanda avtomatik yaradılan qonaq hesab kimliyi və 8 rəqəmli oyunçu nömrəsi</li>
+<li>Seçdiyin ləqəb və personajının görünüşü</li>
+<li>Google hesabını bağlasan: Google hesab kimliyin və e-poçt ünvanın</li>
+</ul>
+<h4>Oyun məlumatları</h4>
+<ul>
+<li>Qızıl, almaz, təcrübə xalları və sahib olduğun əşyalar</li>
+<li>Oyun nəticələri, tapşırıq irəliləyişi və nailiyyətlər</li>
+<li>Profil çərçivəsi və titul kimi seçimlərin</li>
+</ul>
+<h4>Söhbət və icma təhlükəsizliyi</h4>
+<ul>
+<li>Oyundaxili yazılı söhbət mesajları</li>
+<li>Dost siyahın və dostlarınla yazışdığın şəxsi mesajlar</li>
+<li>Oyun qeydləri: otaq, rolun, səslər və oyunun nəticəsi</li>
+<li>Göndərdiyin və ya haqqında göndərilən oyunçu şikayətləri</li>
+<li>Dəstək müraciətləri və onlara əlavə etdiyin fayllar (şəkil, video, PDF)</li>
+<li>Xəbərdarlıq, susdurma və qadağa kimi moderasiya qeydləri</li>
+</ul>
+<h4>Alışlar</h4>
+<ul>
+<li>Alınan məhsul, tarix və Google Play sifariş nömrəsi</li>
+<li>Bütün ödənişlər Google Play üzərindən edilir. <strong>Kart və ya bank məlumatlarını görmürük və saxlamırıq.</strong></li>
+</ul>
+<h4>Texniki məlumatlar</h4>
+<ul>
+<li>Oyun serverlərinə qoşularkən IP ünvanın və qoşulma vaxtı</li>
+<li>Tərcümə funksiyasından istifadə etdikdə telefonunun ölkə ayarı (məs. "AZ"); hansı tərcümə xidmətinin istifadə ediləcəyini seçmək üçün</li>
+</ul>
+
+<h3>2. Məlumatlardan necə istifadə edirik</h3>
+<ul>
+<li>Hesabını, əşyalarını və irəliləyişini saxlamaq</li>
+<li>Səni digər oyunçularla oyuna qoşmaq</li>
+<li>Alışlarının həqiqi olduğunu yoxlayıb məhsulları hesabına əlavə etmək</li>
+<li>Mükafatlı reklama baxanda mükafatını vermək</li>
+<li>Oyunçuları söyüş, təhqir, fırıldaq və oyunu pozan davranışlardan qorumaq</li>
+<li>Dəstək müraciətlərinə cavab vermək</li>
+<li>İstəyəndə söhbət mesajlarını və poçtları öz dilinə tərcümə etmək</li>
+</ul>
+<p>Məlumatlarını <strong>satmırıq</strong>.</p>
+
+<h3>3. Reklamlar</h3>
+<p>Timejack-də <strong>yalnız öz istəyinlə</strong> baxdığın mükafatlı reklamlar var. Reklama baxmaq məcburi deyil. Reklamları Unity LevelPlay və onun tərəfdaş reklam şəbəkələri göstərir. Bu xidmətlər reklam göstərmək və ölçmək üçün cihazının reklam kimliyindən, IP ünvanından və cihaz məlumatlarından istifadə edə bilər.</p>
+<p>Avropa İqtisadi Zonası və Birləşmiş Krallıqdakı oyunçulardan fərdiləşdirilmiş reklam üçün əvvəlcədən icazə istənilir. Seçimini istədiyin vaxt oyun ayarlarından dəyişə bilərsən. Cihaz ayarlarından reklam kimliyini sıfırlaya və ya silə bilərsən.</p>
+
+<h3>4. Məlumatların paylaşıldığı xidmətlər</h3>
+<p>Oyunun işləməsi üçün məlumatlar yalnız lazım olduğu qədər bu xidmət təminatçıları ilə paylaşılır:</p>
+<ul>
+<li><strong>Google:</strong> Google Play, alışlar və Google ilə giriş</li>
+<li><strong>Netcup GmbH (Almaniya):</strong> oyun və hesab serverlərimizin yerləşdiyi yer</li>
+<li><strong>Unity Technologies (LevelPlay):</strong> mükafatlı reklamlar</li>
+<li><strong>Tərcümə xidmətləri:</strong> Mesajın və ya poçtun yanındakı tərcümə (⇄) düyməsinə basanda yalnız həmin yazının mətni və seçdiyin dil tərcümə üçün Anthropic (ABŞ) və ya MyMemory / Translated (İtaliya) xidmətinə göndərilir. Adın, oyunçu nömrən və hesab məlumatların göndərilmir. Bəzi tərcümələri öz serverimizdə işləyən tərcümə proqramı edir və heç yerə göndərilmir.</li>
+<li><strong>Səsli söhbət xidməti:</strong> bu funksiya oyuna əlavə ediləndə və sən istifadə edəndə</li>
+</ul>
+<p>Qanun tələb etdikdə məlumatları rəsmi orqanlarla da paylaşa bilərik.</p>
+
+<h3>5. Saxlama müddətləri</h3>
+<ul>
+<li><strong>Hesab və oyun məlumatları:</strong> hesabını silənə qədər</li>
+<li><strong>Söhbət mesajları və şəxsi mesajlar:</strong> 30 gün, sonra avtomatik silinir. Geri aldığın və ya sildiyin şəxsi mesajlar da şikayətlərin yoxlanması üçün bu 30 gün ərzində serverdə qalır.</li>
+<li><strong>Tərcümələr:</strong> eyni mətn yenidən tərcümə edilməsin deyə 30 gün saxlanılır, sonra avtomatik silinir</li>
+<li><strong>Oyun qeydləri:</strong> 90 gün</li>
+<li><strong>Dəstək müraciətlərinə əlavə edilən fayllar:</strong> 90 gün</li>
+<li><strong>Moderasiya qeydləri:</strong> sui-istifadənin qarşısını almaq üçün lazım olduğu müddətcə</li>
+<li><strong>Server ehtiyat nüsxələri:</strong> 14 gün</li>
+</ul>
+
+<h3 id="delete-account-az">6. Hesabını silmək</h3>
+<div class="box">
+<p><strong>Oyunun içindən:</strong> Profil → <strong>Hesabı sil</strong></p>
+<p><strong>E-poçtla:</strong> Oyunçu nömrəni yazaraq <a href="mailto:dracorionsoftware@gmail.com?subject=Timejack%20hesab%20silinmesi">dracorionsoftware@gmail.com</a> ünvanına "Timejack hesab silinməsi" mövzulu e-poçt göndər.</p>
+</div>
+<p>Silinən hesabın məlumatları ən gec 30 gün ərzində sistemdən, ehtiyat nüsxələrdən isə ondan sonrakı 14 gün ərzində həmişəlik silinir. Silinən hesablar, əşyalar və alışlar bərpa edilə bilməz.</p>
+
+<h3>7. Uşaqlar</h3>
+<p>Timejack <strong>13 yaş və yuxarı</strong> oyunçular üçündür. 13 yaşdan kiçiklərdən bilərəkdən məlumat toplamırıq. Belə bir hesab aşkar etsək, onu silirik.</p>
+
+<h3>8. Hüquqların</h3>
+<p>Ölkənin qanunlarına görə (GDPR, CCPA, KVKK kimi) məlumatlarına çıxış əldə etmək, onların düzəldilməsini və ya silinməsini istəmək və emalına etiraz etmək hüququn var. Bunun üçün bizə e-poçt göndərə bilərsən.</p>
+
+<h3>9. Təhlükəsizlik</h3>
+<p>Məlumatlarını qorumaq üçün ağlabatan texniki və inzibati tədbirlər görürük. Lakin internet üzərindən heç bir ötürmə 100% təhlükəsiz deyil.</p>
+
+<h3>10. Dəyişikliklər</h3>
+<p>Bu siyasəti yeniləyə bilərik. Vacib dəyişiklikləri oyundaxili poçtla elan edirik.</p>
+
+<h3>11. Əlaqə</h3>
+<p><strong>DRACORION SOFTWARE LLC</strong><br>8206 Louisiana Blvd NE Ste A, Albuquerque, NM 87113, ABŞ<br><a href="mailto:dracorionsoftware@gmail.com">dracorionsoftware@gmail.com</a></p>
+</section>
+<section class="lang" id="ru" lang="ru">
+<h2>Политика конфиденциальности</h2>
+<p class="date">Последнее обновление: 9 декабря 2026 г.</p>
+<p class="box">Этот перевод носит информационный характер. В случае расхождений действует английская версия.</p>
+<p>Эта политика объясняет, какая информация собирается в <strong>Timejack</strong> — игре, разработанной DRACORION SOFTWARE LLC («мы»), как она используется и какие у тебя есть права.</p>
+
+<h3>1. Какую информацию мы собираем</h3>
+<h4>Данные аккаунта</h4>
+<ul>
+<li>ID гостевого аккаунта и 8-значный номер игрока, которые создаются автоматически при первом запуске игры</li>
+<li>Выбранный тобой никнейм и внешний вид персонажа</li>
+<li>Если ты привяжешь аккаунт Google: ID аккаунта Google и адрес электронной почты</li>
+</ul>
+<h4>Игровые данные</h4>
+<ul>
+<li>Золото, алмазы, очки опыта и твои предметы</li>
+<li>Результаты матчей, прогресс заданий и достижения</li>
+<li>Твой выбор, например рамка профиля и титул</li>
+</ul>
+<h4>Чат и безопасность сообщества</h4>
+<ul>
+<li>Текстовые сообщения во внутриигровом чате</li>
+<li>Твой список друзей и личные сообщения, которыми ты обмениваешься с друзьями</li>
+<li>Записи матчей: комната, твоя роль, голоса и результат матча</li>
+<li>Жалобы игроков, которые отправляешь ты или которые отправлены на тебя</li>
+<li>Обращения в поддержку и прикреплённые к ним файлы (изображения, видео, PDF)</li>
+<li>Записи модерации: предупреждения, блокировки чата и баны</li>
+</ul>
+<h4>Покупки</h4>
+<ul>
+<li>Купленный товар, дата и номер заказа Google Play</li>
+<li>Все платежи проходят через Google Play. <strong>Мы никогда не видим и не храним данные твоей карты или банковского счёта.</strong></li>
+</ul>
+<h4>Технические данные</h4>
+<ul>
+<li>Твой IP-адрес и время подключения к нашим игровым серверам</li>
+<li>Когда ты пользуешься переводом — страна в настройках телефона (например, «RU»), чтобы выбрать подходящий сервис перевода</li>
+</ul>
+
+<h3>2. Как мы используем информацию</h3>
+<ul>
+<li>Чтобы хранить твой аккаунт, предметы и прогресс</li>
+<li>Чтобы подбирать тебе матчи с другими игроками</li>
+<li>Чтобы проверять подлинность покупок и зачислять товары на аккаунт</li>
+<li>Чтобы выдавать награду за просмотр рекламы с вознаграждением</li>
+<li>Чтобы защищать игроков от брани, оскорблений, читерства и деструктивного поведения</li>
+<li>Чтобы отвечать на обращения в поддержку</li>
+<li>Чтобы по твоему запросу переводить сообщения чата и почту на твой язык</li>
+</ul>
+<p>Мы <strong>не продаём</strong> твою информацию.</p>
+
+<h3>3. Реклама</h3>
+<p>В Timejack есть только реклама с вознаграждением, которую ты смотришь <strong>по своему желанию</strong>. Смотреть рекламу никогда не обязательно. Рекламу показывают Unity LevelPlay и её партнёрские рекламные сети. Эти сервисы могут использовать рекламный идентификатор устройства, IP-адрес и данные устройства для показа и измерения рекламы.</p>
+<p>У игроков из Европейской экономической зоны и Великобритании перед показом персонализированной рекламы запрашивается согласие. Ты можешь изменить свой выбор в настройках игры в любое время. Рекламный идентификатор можно сбросить или удалить в настройках устройства.</p>
+
+<h3>4. Поставщики услуг</h3>
+<p>Мы передаём информацию только в том объёме, который нужен для работы игры, следующим поставщикам:</p>
+<ul>
+<li><strong>Google:</strong> Google Play, покупки и вход через Google</li>
+<li><strong>Netcup GmbH (Германия):</strong> хостинг наших игровых серверов и серверов аккаунтов</li>
+<li><strong>Unity Technologies (LevelPlay):</strong> реклама с вознаграждением</li>
+<li><strong>Сервисы перевода:</strong> когда ты нажимаешь кнопку перевода (⇄) рядом с сообщением или письмом, для перевода в Anthropic (США) или MyMemory / Translated (Италия) отправляются только текст этого сообщения и выбранный язык. Твоё имя, номер игрока и данные аккаунта не отправляются. Часть переводов выполняет программа перевода на нашем собственном сервере — такие тексты никуда не отправляются.</li>
+<li><strong>Сервис голосового чата:</strong> когда эта функция появится в игре и ты будешь ею пользоваться</li>
+</ul>
+<p>Мы также можем передавать информацию государственным органам, если этого требует закон.</p>
+
+<h3>5. Сроки хранения</h3>
+<ul>
+<li><strong>Данные аккаунта и игры:</strong> до удаления аккаунта</li>
+<li><strong>Сообщения чата и личные сообщения:</strong> 30 дней, затем удаляются автоматически. Личные сообщения, которые ты отозвал или удалил, тоже остаются на сервере эти 30 дней, чтобы можно было рассмотреть жалобы.</li>
+<li><strong>Переводы:</strong> хранятся 30 дней, чтобы один и тот же текст не переводился повторно, затем удаляются автоматически</li>
+<li><strong>Записи матчей:</strong> 90 дней</li>
+<li><strong>Файлы, прикреплённые к обращениям в поддержку:</strong> 90 дней</li>
+<li><strong>Записи модерации:</strong> столько, сколько нужно для предотвращения злоупотреблений</li>
+<li><strong>Резервные копии сервера:</strong> 14 дней</li>
+</ul>
+
+<h3 id="delete-account-ru">6. Удаление аккаунта</h3>
+<div class="box">
+<p><strong>В игре:</strong> Профиль → <strong>Удалить аккаунт</strong></p>
+<p><strong>По электронной почте:</strong> отправь письмо с темой «Timejack удаление аккаунта» и своим номером игрока на адрес <a href="mailto:dracorionsoftware@gmail.com?subject=Timejack%20udalenie%20akkaunta">dracorionsoftware@gmail.com</a>.</p>
+</div>
+<p>Данные удалённого аккаунта безвозвратно удаляются из наших систем в течение 30 дней, а из резервных копий — в течение следующих 14 дней. Удалённые аккаунты, предметы и покупки восстановить нельзя.</p>
+
+<h3>7. Дети</h3>
+<p>Timejack предназначена для игроков <strong>от 13 лет</strong>. Мы сознательно не собираем информацию о детях младше 13 лет. Если мы обнаружим такой аккаунт, мы его удалим.</p>
+
+<h3>8. Твои права</h3>
+<p>В зависимости от законов твоей страны (например, GDPR, CCPA или KVKK) ты имеешь право получить доступ к своей информации, потребовать её исправления или удаления и возразить против её обработки. Для этого напиши нам по электронной почте.</p>
+
+<h3>9. Безопасность</h3>
+<p>Мы принимаем разумные технические и организационные меры для защиты твоей информации. Однако никакая передача данных через интернет не может быть защищена на 100 %.</p>
+
+<h3>10. Изменения</h3>
+<p>Мы можем обновлять эту политику. О важных изменениях мы сообщим через внутриигровую почту.</p>
+
+<h3>11. Контакты</h3>
+<p><strong>DRACORION SOFTWARE LLC</strong><br>8206 Louisiana Blvd NE Ste A, Albuquerque, NM 87113, США<br><a href="mailto:dracorionsoftware@gmail.com">dracorionsoftware@gmail.com</a></p>
+</section>
+<section class="lang" id="id" lang="id">
+<h2>Kebijakan Privasi</h2>
+<p class="date">Terakhir diperbarui: 9 Desember 2026</p>
+<p class="box">Terjemahan ini hanya untuk informasi. Jika ada perbedaan, versi bahasa Inggris yang berlaku.</p>
+<p>Kebijakan ini menjelaskan informasi apa yang dikumpulkan di <strong>Timejack</strong>, game yang dikembangkan oleh DRACORION SOFTWARE LLC ("kami"), bagaimana informasi itu digunakan, dan apa saja hakmu.</p>
+
+<h3>1. Informasi yang kami kumpulkan</h3>
+<h4>Informasi akun</h4>
+<ul>
+<li>ID akun tamu dan nomor pemain 8 digit yang dibuat otomatis saat kamu pertama kali membuka game</li>
+<li>Nama panggilan dan tampilan karakter yang kamu pilih</li>
+<li>Jika kamu menautkan akun Google: ID akun Google dan alamat email kamu</li>
+</ul>
+<h4>Informasi game</h4>
+<ul>
+<li>Emas, berlian, poin pengalaman, dan item yang kamu miliki</li>
+<li>Hasil pertandingan, kemajuan tugas, dan pencapaian</li>
+<li>Pilihanmu seperti bingkai profil dan gelar</li>
+</ul>
+<h4>Obrolan dan keamanan komunitas</h4>
+<ul>
+<li>Pesan obrolan teks di dalam game</li>
+<li>Daftar temanmu dan pesan pribadi yang kamu kirim dengan teman</li>
+<li>Catatan pertandingan: ruangan, peranmu, suara, dan hasil pertandingan</li>
+<li>Laporan pemain yang kamu kirim atau yang dikirim tentang kamu</li>
+<li>Permintaan dukungan dan file yang kamu lampirkan (gambar, video, PDF)</li>
+<li>Catatan moderasi seperti peringatan, pembisuan, dan larangan</li>
+</ul>
+<h4>Pembelian</h4>
+<ul>
+<li>Produk yang dibeli, tanggal, dan nomor pesanan Google Play</li>
+<li>Semua pembayaran diproses oleh Google Play. <strong>Kami tidak pernah melihat atau menyimpan detail kartu atau bank kamu.</strong></li>
+</ul>
+<h4>Informasi teknis</h4>
+<ul>
+<li>Alamat IP dan waktu koneksi saat kamu terhubung ke server game kami</li>
+<li>Saat kamu menggunakan terjemahan, pengaturan negara di ponselmu (mis. "ID"), untuk memilih layanan terjemahan yang digunakan</li>
+</ul>
+
+<h3>2. Cara kami menggunakan informasi</h3>
+<ul>
+<li>Untuk menyimpan akun, item, dan kemajuanmu</li>
+<li>Untuk mempertemukanmu dengan pemain lain</li>
+<li>Untuk memastikan pembelianmu asli dan menambahkannya ke akunmu</li>
+<li>Untuk memberikan hadiah saat kamu menonton iklan berhadiah</li>
+<li>Untuk melindungi pemain dari kata-kata kasar, pelecehan, kecurangan, dan perilaku yang mengganggu</li>
+<li>Untuk menjawab permintaan dukungan</li>
+<li>Untuk menerjemahkan pesan obrolan dan surat ke bahasamu saat kamu memintanya</li>
+</ul>
+<p>Kami <strong>tidak menjual</strong> informasimu.</p>
+
+<h3>3. Iklan</h3>
+<p>Timejack hanya berisi iklan berhadiah yang kamu tonton <strong>atas pilihanmu sendiri</strong>. Menonton iklan tidak pernah wajib. Iklan ditampilkan oleh Unity LevelPlay dan jaringan iklan mitranya. Layanan ini dapat menggunakan ID iklan, alamat IP, dan informasi perangkatmu untuk menampilkan dan mengukur iklan.</p>
+<p>Pemain di Wilayah Ekonomi Eropa dan Inggris dimintai persetujuan sebelum iklan yang dipersonalisasi ditampilkan. Kamu dapat mengubah pilihanmu kapan saja di pengaturan game. Kamu dapat menyetel ulang atau menghapus ID iklan di pengaturan perangkat.</p>
+
+<h3>4. Penyedia layanan</h3>
+<p>Kami hanya membagikan informasi sejauh yang diperlukan agar game berjalan, kepada penyedia berikut:</p>
+<ul>
+<li><strong>Google:</strong> Google Play, pembelian, dan masuk dengan Google</li>
+<li><strong>Netcup GmbH (Jerman):</strong> hosting server game dan server akun kami</li>
+<li><strong>Unity Technologies (LevelPlay):</strong> iklan berhadiah</li>
+<li><strong>Layanan terjemahan:</strong> Saat kamu mengetuk tombol terjemahkan (⇄) di samping pesan atau surat, hanya teks pesan tersebut dan bahasa pilihanmu yang dikirim ke Anthropic (AS) atau MyMemory / Translated (Italia) untuk diterjemahkan. Nama, nomor pemain, dan detail akunmu tidak dikirim. Sebagian terjemahan dibuat oleh perangkat lunak terjemahan di server kami sendiri dan tidak dikirim ke mana pun.</li>
+<li><strong>Layanan obrolan suara:</strong> saat fitur ini ditambahkan dan kamu menggunakannya</li>
+</ul>
+<p>Kami juga dapat membagikan informasi kepada pihak berwenang jika diwajibkan oleh hukum.</p>
+
+<h3>5. Masa penyimpanan</h3>
+<ul>
+<li><strong>Data akun dan game:</strong> sampai kamu menghapus akunmu</li>
+<li><strong>Pesan obrolan dan pesan pribadi:</strong> 30 hari, lalu dihapus otomatis. Pesan pribadi yang kamu tarik atau hapus juga tetap di server kami selama 30 hari ini agar laporan dapat ditinjau.</li>
+<li><strong>Terjemahan:</strong> disimpan 30 hari agar teks yang sama tidak diterjemahkan lagi, lalu dihapus otomatis</li>
+<li><strong>Catatan pertandingan:</strong> 90 hari</li>
+<li><strong>File yang dilampirkan pada permintaan dukungan:</strong> 90 hari</li>
+<li><strong>Catatan moderasi:</strong> selama diperlukan untuk mencegah penyalahgunaan</li>
+<li><strong>Cadangan server:</strong> 14 hari</li>
+</ul>
+
+<h3 id="delete-account-id">6. Menghapus akunmu</h3>
+<div class="box">
+<p><strong>Di dalam game:</strong> Profil → <strong>Hapus akun</strong></p>
+<p><strong>Lewat email:</strong> Kirim email dengan subjek "Timejack hapus akun" beserta nomor pemainmu ke <a href="mailto:dracorionsoftware@gmail.com?subject=Timejack%20hapus%20akun">dracorionsoftware@gmail.com</a>.</p>
+</div>
+<p>Data akun yang dihapus akan dihapus secara permanen dari sistem kami dalam 30 hari, dan dari cadangan dalam 14 hari setelahnya. Akun, item, dan pembelian yang dihapus tidak dapat dipulihkan.</p>
+
+<h3>7. Anak-anak</h3>
+<p>Timejack ditujukan untuk pemain <strong>berusia 13 tahun ke atas</strong>. Kami tidak dengan sengaja mengumpulkan informasi dari anak di bawah 13 tahun. Jika kami mengetahui ada akun seperti itu, kami akan menghapusnya.</p>
+
+<h3>8. Hak-hakmu</h3>
+<p>Tergantung pada hukum di negaramu (seperti GDPR, CCPA, atau KVKK), kamu berhak mengakses informasimu, meminta perbaikan atau penghapusannya, dan menolak pemrosesannya. Untuk itu, kirimi kami email.</p>
+
+<h3>9. Keamanan</h3>
+<p>Kami mengambil langkah teknis dan organisasi yang wajar untuk melindungi informasimu. Namun, tidak ada transmisi melalui internet yang 100% aman.</p>
+
+<h3>10. Perubahan</h3>
+<p>Kami dapat memperbarui kebijakan ini. Perubahan penting akan kami umumkan melalui surat di dalam game.</p>
+
+<h3>11. Kontak</h3>
+<p><strong>DRACORION SOFTWARE LLC</strong><br>8206 Louisiana Blvd NE Ste A, Albuquerque, NM 87113, AS<br><a href="mailto:dracorionsoftware@gmail.com">dracorionsoftware@gmail.com</a></p>
+</section>
+<section class="lang" id="ka" lang="ka">
+<h2>კონფიდენციალურობის პოლიტიკა</h2>
+<p class="date">ბოლო განახლება: 2026 წლის 9 დეკემბერი</p>
+<p class="box">ეს თარგმანი საინფორმაციოა. შეუსაბამობის შემთხვევაში მოქმედებს ინგლისური ვერსია.</p>
+<p>ეს პოლიტიკა განმარტავს, რა ინფორმაცია გროვდება <strong>Timejack</strong>-ში — DRACORION SOFTWARE LLC-ის („ჩვენ“) მიერ შექმნილ თამაშში, როგორ გამოიყენება ის და რა უფლებები გაქვს.</p>
+
+<h3>1. რა ინფორმაციას ვაგროვებთ</h3>
+<h4>ანგარიშის ინფორმაცია</h4>
+<ul>
+<li>სტუმრის ანგარიშის ID და 8-ნიშნა მოთამაშის ნომერი, რომლებიც ავტომატურად იქმნება თამაშის პირველად გახსნისას</li>
+<li>შენ მიერ არჩეული მეტსახელი და პერსონაჟის გარეგნობა</li>
+<li>თუ Google ანგარიშს მიაბამ: შენი Google ანგარიშის ID და ელფოსტის მისამართი</li>
+</ul>
+<h4>თამაშის ინფორმაცია</h4>
+<ul>
+<li>ოქრო, ალმასები, გამოცდილების ქულები და შენი ნივთები</li>
+<li>მატჩების შედეგები, დავალებების პროგრესი და მიღწევები</li>
+<li>შენი არჩევანი, მაგალითად პროფილის ჩარჩო და ტიტული</li>
+</ul>
+<h4>ჩატი და საზოგადოების უსაფრთხოება</h4>
+<ul>
+<li>თამაშის შიდა ჩატის ტექსტური შეტყობინებები</li>
+<li>შენი მეგობრების სია და პირადი შეტყობინებები, რომლებსაც მეგობრებს უგზავნი</li>
+<li>მატჩების ჩანაწერები: ოთახი, შენი როლი, ხმები და მატჩის შედეგი</li>
+<li>მოთამაშეთა საჩივრები, რომლებსაც შენ აგზავნი ან რომლებიც შენზეა გაგზავნილი</li>
+<li>მხარდაჭერის მოთხოვნები და მათზე მიმაგრებული ფაილები (სურათები, ვიდეოები, PDF)</li>
+<li>მოდერაციის ჩანაწერები: გაფრთხილებები, ჩატის დადუმება და დაბლოკვა</li>
+</ul>
+<h4>შესყიდვები</h4>
+<ul>
+<li>შეძენილი პროდუქტი, თარიღი და Google Play-ის შეკვეთის ნომერი</li>
+<li>ყველა გადახდა ხორციელდება Google Play-ის მეშვეობით. <strong>ჩვენ არასოდეს ვხედავთ და არ ვინახავთ შენი ბარათის ან ბანკის მონაცემებს.</strong></li>
+</ul>
+<h4>ტექნიკური ინფორმაცია</h4>
+<ul>
+<li>შენი IP მისამართი და დაკავშირების დრო, როცა ჩვენს სათამაშო სერვერებს უკავშირდები</li>
+<li>თარგმნის გამოყენებისას — ტელეფონის ქვეყნის პარამეტრი (მაგ. „GE“), რათა შეირჩეს თარგმნის შესაბამისი სერვისი</li>
+</ul>
+
+<h3>2. როგორ ვიყენებთ ინფორმაციას</h3>
+<ul>
+<li>შენი ანგარიშის, ნივთებისა და პროგრესის შესანახად</li>
+<li>სხვა მოთამაშეებთან მატჩში დასაკავშირებლად</li>
+<li>შესყიდვების ნამდვილობის შესამოწმებლად და ანგარიშზე დასამატებლად</li>
+<li>ჯილდოიანი რეკლამის ნახვისას ჯილდოს მისაცემად</li>
+<li>მოთამაშეების დასაცავად უხამსობის, შეურაცხყოფის, თაღლითობისა და თამაშის ხელისშემშლელი ქცევისგან</li>
+<li>მხარდაჭერის მოთხოვნებზე პასუხის გასაცემად</li>
+<li>შენი თხოვნით ჩატის შეტყობინებებისა და ფოსტის შენს ენაზე სათარგმნად</li>
+</ul>
+<p>ჩვენ <strong>არ ვყიდით</strong> შენს ინფორმაციას.</p>
+
+<h3>3. რეკლამა</h3>
+<p>Timejack-ში არის მხოლოდ ჯილდოიანი რეკლამა, რომელსაც <strong>შენი სურვილით</strong> უყურებ. რეკლამის ყურება არასოდესაა სავალდებულო. რეკლამას აჩვენებს Unity LevelPlay და მისი პარტნიორი სარეკლამო ქსელები. ამ სერვისებს შეუძლიათ გამოიყენონ შენი მოწყობილობის სარეკლამო ID, IP მისამართი და მოწყობილობის ინფორმაცია რეკლამის საჩვენებლად და გასაზომად.</p>
+<p>ევროპის ეკონომიკური ზონისა და გაერთიანებული სამეფოს მოთამაშეებს პერსონალიზებული რეკლამის ჩვენებამდე თანხმობას ვთხოვთ. არჩევანის შეცვლა ნებისმიერ დროს შეგიძლია თამაშის პარამეტრებში. სარეკლამო ID-ის გადაყენება ან წაშლა შეგიძლია მოწყობილობის პარამეტრებში.</p>
+
+<h3>4. მომსახურების მიმწოდებლები</h3>
+<p>ინფორმაციას ვუზიარებთ მხოლოდ იმდენად, რამდენადაც საჭიროა თამაშის მუშაობისთვის, შემდეგ მიმწოდებლებს:</p>
+<ul>
+<li><strong>Google:</strong> Google Play, შესყიდვები და Google-ით შესვლა</li>
+<li><strong>Netcup GmbH (გერმანია):</strong> ჩვენი სათამაშო და ანგარიშების სერვერების ჰოსტინგი</li>
+<li><strong>Unity Technologies (LevelPlay):</strong> ჯილდოიანი რეკლამა</li>
+<li><strong>თარგმნის სერვისები:</strong> როცა შეტყობინების ან წერილის გვერდით თარგმნის (⇄) ღილაკს აჭერ, სათარგმნად Anthropic-ს (აშშ) ან MyMemory / Translated-ს (იტალია) ეგზავნება მხოლოდ ამ შეტყობინების ტექსტი და შენ მიერ არჩეული ენა. შენი სახელი, მოთამაშის ნომერი და ანგარიშის მონაცემები არ იგზავნება. ზოგ თარგმანს ჩვენს საკუთარ სერვერზე მომუშავე სათარგმნი პროგრამა აკეთებს და ის არსად იგზავნება.</li>
+<li><strong>ხმოვანი ჩატის სერვისი:</strong> როცა ეს ფუნქცია დაემატება და შენ გამოიყენებ</li>
+</ul>
+<p>კანონის მოთხოვნის შემთხვევაში ინფორმაცია შეიძლება გავუზიაროთ სახელმწიფო ორგანოებსაც.</p>
+
+<h3>5. შენახვის ვადები</h3>
+<ul>
+<li><strong>ანგარიშისა და თამაშის მონაცემები:</strong> სანამ ანგარიშს წაშლი</li>
+<li><strong>ჩატის შეტყობინებები და პირადი შეტყობინებები:</strong> 30 დღე, შემდეგ ავტომატურად იშლება. პირადი შეტყობინებები, რომლებიც გააუქმე ან წაშალე, ასევე რჩება სერვერზე ამ 30 დღის განმავლობაში, რათა საჩივრები განვიხილოთ.</li>
+<li><strong>თარგმანები:</strong> ინახება 30 დღე, რომ ერთი და იგივე ტექსტი ხელახლა არ ითარგმნოს, შემდეგ ავტომატურად იშლება</li>
+<li><strong>მატჩების ჩანაწერები:</strong> 90 დღე</li>
+<li><strong>მხარდაჭერის მოთხოვნებზე მიმაგრებული ფაილები:</strong> 90 დღე</li>
+<li><strong>მოდერაციის ჩანაწერები:</strong> იმდენ ხანს, რამდენიც საჭიროა ბოროტად გამოყენების თავიდან ასაცილებლად</li>
+<li><strong>სერვერის სარეზერვო ასლები:</strong> 14 დღე</li>
+</ul>
+
+<h3 id="delete-account-ka">6. ანგარიშის წაშლა</h3>
+<div class="box">
+<p><strong>თამაშში:</strong> პროფილი → <strong>ანგარიშის წაშლა</strong></p>
+<p><strong>ელფოსტით:</strong> გამოგვიგზავნე წერილი თემით „Timejack account deletion“ და შენი მოთამაშის ნომრით მისამართზე <a href="mailto:dracorionsoftware@gmail.com?subject=Timejack%20account%20deletion">dracorionsoftware@gmail.com</a>.</p>
+</div>
+<p>წაშლილი ანგარიშის მონაცემები ჩვენი სისტემებიდან სამუდამოდ იშლება 30 დღის განმავლობაში, სარეზერვო ასლებიდან კი — შემდგომი 14 დღის განმავლობაში. წაშლილი ანგარიშების, ნივთებისა და შესყიდვების აღდგენა შეუძლებელია.</p>
+
+<h3>7. ბავშვები</h3>
+<p>Timejack განკუთვნილია <strong>13 წლის და უფროსი ასაკის</strong> მოთამაშეებისთვის. ჩვენ შეგნებულად არ ვაგროვებთ ინფორმაციას 13 წლამდე ბავშვებზე. თუ ასეთ ანგარიშს აღმოვაჩენთ, წავშლით.</p>
+
+<h3>8. შენი უფლებები</h3>
+<p>შენი ქვეყნის კანონების მიხედვით (მაგ. GDPR, CCPA ან KVKK) გაქვს უფლება, მიიღო წვდომა შენს ინფორმაციაზე, მოითხოვო მისი გასწორება ან წაშლა და გააპროტესტო მისი დამუშავება. ამისთვის მოგვწერე ელფოსტით.</p>
+
+<h3>9. უსაფრთხოება</h3>
+<p>შენი ინფორმაციის დასაცავად ვიღებთ გონივრულ ტექნიკურ და ორგანიზაციულ ზომებს. თუმცა ინტერნეტით არცერთი გადაცემა არ არის 100%-ით უსაფრთხო.</p>
+
+<h3>10. ცვლილებები</h3>
+<p>შეიძლება ეს პოლიტიკა განვაახლოთ. მნიშვნელოვან ცვლილებებს თამაშის შიდა ფოსტით გამოვაცხადებთ.</p>
+
+<h3>11. კონტაქტი</h3>
+<p><strong>DRACORION SOFTWARE LLC</strong><br>8206 Louisiana Blvd NE Ste A, Albuquerque, NM 87113, აშშ<br><a href="mailto:dracorionsoftware@gmail.com">dracorionsoftware@gmail.com</a></p>
+</section>
+<section class="lang" id="pt" lang="pt">
+<h2>Política de Privacidade</h2>
+<p class="date">Última atualização: 9 de dezembro de 2026</p>
+<p class="box">Esta tradução é apenas informativa. Em caso de divergência, prevalece a versão em inglês.</p>
+<p>Esta política explica quais informações são coletadas em <strong>Timejack</strong>, um jogo desenvolvido pela DRACORION SOFTWARE LLC ("nós"), como elas são usadas e quais são os seus direitos.</p>
+
+<h3>1. Informações que coletamos</h3>
+<h4>Informações da conta</h4>
+<ul>
+<li>Um ID de conta de convidado e um número de jogador de 8 dígitos, criados automaticamente na primeira vez que você abre o jogo</li>
+<li>O apelido e a aparência do personagem que você escolher</li>
+<li>Se você vincular uma conta Google: o ID da sua conta Google e seu endereço de e-mail</li>
+</ul>
+<h4>Informações do jogo</h4>
+<ul>
+<li>Ouro, diamantes, pontos de experiência e os itens que você possui</li>
+<li>Resultados das partidas, progresso das tarefas e conquistas</li>
+<li>Escolhas como a moldura do perfil e o título</li>
+</ul>
+<h4>Chat e segurança da comunidade</h4>
+<ul>
+<li>Mensagens de texto do chat do jogo</li>
+<li>Sua lista de amigos e as mensagens privadas que você troca com amigos</li>
+<li>Registros das partidas: sala, seu papel, votos e o resultado da partida</li>
+<li>Denúncias de jogadores que você envia ou que são enviadas sobre você</li>
+<li>Pedidos de suporte e os arquivos que você anexa a eles (imagens, vídeos, PDFs)</li>
+<li>Registros de moderação, como avisos, silenciamentos e banimentos</li>
+</ul>
+<h4>Compras</h4>
+<ul>
+<li>O produto comprado, a data e o número do pedido do Google Play</li>
+<li>Todos os pagamentos são processados pelo Google Play. <strong>Nunca vemos nem armazenamos os dados do seu cartão ou banco.</strong></li>
+</ul>
+<h4>Informações técnicas</h4>
+<ul>
+<li>Seu endereço IP e o horário de conexão quando você se conecta aos nossos servidores de jogo</li>
+<li>Quando você usa a tradução, a configuração de país do seu celular (por exemplo, "BR"), usada para escolher qual serviço de tradução usar</li>
+</ul>
+
+<h3>2. Como usamos as informações</h3>
+<ul>
+<li>Para guardar sua conta, seus itens e seu progresso</li>
+<li>Para colocar você em partidas com outros jogadores</li>
+<li>Para verificar se suas compras são legítimas e adicioná-las à sua conta</li>
+<li>Para entregar sua recompensa quando você assiste a um anúncio premiado</li>
+<li>Para proteger os jogadores de palavrões, assédio, trapaças e comportamentos que atrapalham o jogo</li>
+<li>Para responder pedidos de suporte</li>
+<li>Para traduzir mensagens do chat e correspondências para o seu idioma quando você pedir</li>
+</ul>
+<p>Nós <strong>não vendemos</strong> suas informações.</p>
+
+<h3>3. Anúncios</h3>
+<p>Timejack contém apenas anúncios premiados que você assiste <strong>por escolha própria</strong>. Assistir a anúncios nunca é obrigatório. Os anúncios são exibidos pelo Unity LevelPlay e suas redes de anúncios parceiras. Esses serviços podem usar o ID de publicidade, o endereço IP e as informações do seu dispositivo para exibir e medir anúncios.</p>
+<p>Jogadores no Espaço Econômico Europeu e no Reino Unido recebem um pedido de consentimento antes de anúncios personalizados serem exibidos. Você pode mudar sua escolha a qualquer momento nas configurações do jogo. Você pode redefinir ou excluir o ID de publicidade nas configurações do dispositivo.</p>
+
+<h3>4. Prestadores de serviço</h3>
+<p>Compartilhamos informações apenas na medida necessária para o funcionamento do jogo, com estes prestadores:</p>
+<ul>
+<li><strong>Google:</strong> Google Play, compras e login com Google</li>
+<li><strong>Netcup GmbH (Alemanha):</strong> hospedagem dos nossos servidores de jogo e de contas</li>
+<li><strong>Unity Technologies (LevelPlay):</strong> anúncios premiados</li>
+<li><strong>Serviços de tradução:</strong> Quando você toca no botão de traduzir (⇄) ao lado de uma mensagem ou correspondência, apenas o texto dessa mensagem e o idioma escolhido são enviados à Anthropic (EUA) ou à MyMemory / Translated (Itália) para tradução. Seu nome, número de jogador e dados da conta não são enviados. Algumas traduções são feitas por um software de tradução em nosso próprio servidor e não são enviadas a lugar nenhum.</li>
+<li><strong>Serviço de chat de voz:</strong> quando esse recurso for adicionado e você o usar</li>
+</ul>
+<p>Também podemos compartilhar informações com autoridades quando exigido por lei.</p>
+
+<h3>5. Prazos de armazenamento</h3>
+<ul>
+<li><strong>Dados da conta e do jogo:</strong> até você excluir sua conta</li>
+<li><strong>Mensagens do chat e mensagens privadas:</strong> 30 dias, depois são excluídas automaticamente. Mensagens privadas que você desfez ou excluiu também ficam em nosso servidor durante esses 30 dias para que denúncias possam ser analisadas.</li>
+<li><strong>Traduções:</strong> guardadas por 30 dias para que o mesmo texto não seja traduzido de novo, depois excluídas automaticamente</li>
+<li><strong>Registros das partidas:</strong> 90 dias</li>
+<li><strong>Arquivos anexados a pedidos de suporte:</strong> 90 dias</li>
+<li><strong>Registros de moderação:</strong> pelo tempo necessário para evitar abusos</li>
+<li><strong>Backups do servidor:</strong> 14 dias</li>
+</ul>
+
+<h3 id="delete-account-pt">6. Excluir sua conta</h3>
+<div class="box">
+<p><strong>No jogo:</strong> Perfil → <strong>Excluir conta</strong></p>
+<p><strong>Por e-mail:</strong> envie um e-mail com o assunto "Timejack exclusão de conta" e o seu número de jogador para <a href="mailto:dracorionsoftware@gmail.com?subject=Timejack%20exclusao%20de%20conta">dracorionsoftware@gmail.com</a>.</p>
+</div>
+<p>Os dados de uma conta excluída são removidos permanentemente dos nossos sistemas em até 30 dias e dos backups nos 14 dias seguintes. Contas, itens e compras excluídos não podem ser recuperados.</p>
+
+<h3>7. Crianças</h3>
+<p>Timejack é destinado a jogadores com <strong>13 anos ou mais</strong>. Não coletamos intencionalmente informações de crianças menores de 13 anos. Se descobrirmos uma conta assim, vamos excluí-la.</p>
+
+<h3>8. Seus direitos</h3>
+<p>Dependendo das leis do seu país (como LGPD, GDPR, CCPA ou KVKK), você tem o direito de acessar suas informações, pedir que sejam corrigidas ou excluídas e se opor ao seu tratamento. Para isso, envie-nos um e-mail.</p>
+
+<h3>9. Segurança</h3>
+<p>Adotamos medidas técnicas e organizacionais razoáveis para proteger suas informações. No entanto, nenhuma transmissão pela internet é 100% segura.</p>
+
+<h3>10. Alterações</h3>
+<p>Podemos atualizar esta política. Anunciaremos alterações importantes pelo correio do jogo.</p>
+
+<h3>11. Contato</h3>
+<p><strong>DRACORION SOFTWARE LLC</strong><br>8206 Louisiana Blvd NE Ste A, Albuquerque, NM 87113, EUA<br><a href="mailto:dracorionsoftware@gmail.com">dracorionsoftware@gmail.com</a></p>
 </section>
 
 <footer>© 2026 DRACORION SOFTWARE LLC</footer>
